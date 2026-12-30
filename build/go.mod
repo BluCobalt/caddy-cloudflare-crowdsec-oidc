@@ -6,9 +6,9 @@ require (
 	github.com/caddy-dns/cloudflare v0.2.4
 	github.com/caddyserver/caddy/v2 v2.11.9
 	github.com/caddyserver/transform-encoder v0.0.0-20260423033309-ba4124974830
-	github.com/hslatman/caddy-crowdsec-bouncer v0.15.0
+	github.com/hslatman/caddy-crowdsec-bouncer v0.15.1
 	github.com/mholt/caddy-l4 v0.1.3
-	github.com/relvacode/caddy-oidc v0.4.3
+	github.com/relvacode/caddy-oidc v0.4.5
 )
 
 require (
